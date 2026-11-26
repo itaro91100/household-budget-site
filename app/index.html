@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget for the Rivera Family</title>
+<meta name="description" content="Hearth & Ledger is the Rivera family's household budget: income, spending by category, monthly budgets, savings goals and bills, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/dashboard" aria-label="Hearth and Ledger home">
+      <span class="brand-mark" aria-hidden="true">&#8962;</span>
+      <span class="brand-text"><strong>Hearth &amp; Ledger</strong><em>The Rivera family budget</em></span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/insights" data-nav="insights">Insights</a>
+    </nav>
+    <p class="month-badge">November 2026</p>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite">
+  <noscript>
+    <section class="card">
+      <h1>Your budget needs JavaScript</h1>
+      <p>Hearth &amp; Ledger keeps the Rivera family's figures in this page and
+      draws its charts with a little JavaScript. Please enable JavaScript to
+      see the dashboard, transactions, budgets, goals and insights.</p>
+    </section>
+  </noscript>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>Hearth &amp; Ledger</strong> — the Rivera family's household
+    budget for November 2026. Figures are the family's own records, kept on
+    this device; nothing leaves it.</p>
+    <p class="footer-links">
+      <a href="#/dashboard">Dashboard</a> &middot;
+      <a href="#/transactions">Transactions</a> &middot;
+      <a href="#/budgets">Budgets</a> &middot;
+      <a href="#/goals">Goals</a> &middot;
+      <a href="#/insights">Insights</a>
+    </p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
